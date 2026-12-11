@@ -1,12 +1,10 @@
-<<<<<<< HEAD
 .venv/
 .env
+.env.*
+!.env.example
 __pycache__/
+*.pyc
 node_modules/
 .next/
 data/store/
-=======
-node_modules/
-dist/
-.env
->>>>>>> 77a4a6f1fc3e258a6baa64dcc1d362b7ac2c3ab3
+.DS_Store
